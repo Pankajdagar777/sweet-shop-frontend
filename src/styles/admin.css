@@ -1,0 +1,21 @@
+/* src/styles/admin.css */
+.admin-page {
+  padding: 24px 5vw;
+}
+
+.admin-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 20px;
+}
+
+.admin-header-title {
+  font-size: 1.8rem;
+  font-weight: 600;
+}
+
+.admin-header-badge {
+  font-size: 0.8rem;
+  color: var(--accent);
+}

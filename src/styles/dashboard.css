@@ -1,0 +1,21 @@
+/* src/styles/dashboard.css */
+.dashboard-page {
+  padding: 24px 5vw;
+}
+
+.dashboard-header {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.dashboard-header-title {
+  font-size: 1.8rem;
+  font-weight: 600;
+}
+
+.dashboard-header-subtitle {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
